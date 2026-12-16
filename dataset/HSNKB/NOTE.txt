@@ -1,0 +1,16 @@
+HSNKB file versions
+
+fixed_mappings_with_nls_new.csv
+    Current version (v2, December 2026). Use this file.
+
+archive/fixed_mappings_with_nls_new_v1.csv
+    Earlier version (v1). This was the model input in the experiments
+    reported in the JURIX 2025 paper.
+
+Difference between v1 and v2
+    Only the natural_language_sentence column differs. In v2 the phrase
+    "has a ... towards" in each sentence matches the position label in the
+    action column (duty, power, liberty, immunity, disability, duty and
+    power). 98 of the 377 sentences were revised; the other 279 are
+    unchanged. The action column, which carries the expert classification,
+    and all other columns are identical in both versions.
